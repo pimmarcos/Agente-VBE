@@ -173,7 +173,7 @@ app.post('/api/chat', async (req, res) => {
     res.json({ reply });
 
   } catch (err) {
-    console.error(err);
+    console.error('Erro geral:', err.message);
     res.status(500).json({ error: 'Erro ao conectar com a IA.' });
   }
 });
